@@ -20,6 +20,7 @@ if [ $PAST \< ${TODAY} ]; then
     YEARMON=$(date -d ${PAST} +%Y%m)
     curl \
       -L \
+            --fail \
       --silent \
       -o maps/${PAST}.tif \
       ${BASE_URL}/${YEARMON}/${BASENAME}

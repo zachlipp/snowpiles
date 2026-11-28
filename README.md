@@ -4,6 +4,8 @@
 
 I love Garret Dash Nelson's [snowpiles](http://viewshed.matinic.us/2018/01/13/1139/) visualization. Given the insane amount of snow the US has gotten this season, I decided to update the map.
 
+![](animated.gif)
+
 The code here is almost entirely copied and pasted from the blog post above, save for:
 - I moved downloading the maps into bash to learn how to iterate over dates.
 - I cache files as I download or create them so I can incrementally update the map.
