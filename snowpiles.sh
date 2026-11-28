@@ -68,7 +68,10 @@ for map in hillshade/*.tif; do
     convert $map \
       -crop 1311x850+196+164 \
       +repage \
-      -resize '50%' \
+      -resize '1200x675' \
+      -background black \
+      -gravity center \
+      -extent 1200x675 \
       -quiet \
       ./gifs/${mapname}.gif;
   fi
